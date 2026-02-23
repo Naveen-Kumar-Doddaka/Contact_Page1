@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Custom Digital Art Commissions</title>
+
+<style>
+
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F8FAFC;
+    color:#0F172A;
+}
+
+/* ===== HEADER ===== */
+header{
+    background:#0F172A;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:#FFFFFF;
+}
+
+nav a{
+    color:#CBD5E1;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38BDF8;
+}
+
+/* ===== HERO ===== */
+.contact-hero{
+    text-align:center;
+    padding:80px 20px 40px;
+}
+
+.contact-hero h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.contact-hero p{
+    color:#475569;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact-container{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:50px;
+    padding:40px 8% 80px;
+    flex-wrap:wrap;
+}
+
+/* Contact Info */
+.contact-info{
+    flex:1;
+    min-width:280px;
+}
+
+.contact-info h2{
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin-bottom:15px;
+    color:#475569;
+}
+
+/* Contact Form */
+.contact-form{
+    flex:1;
+    min-width:280px;
+    background:#FFFFFF;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0 20px;
+    border:1px solid #CBD5E1;
+    border-radius:8px;
+    outline:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:#2563EB;
+}
+
+.contact-form button{
+    width:100%;
+    padding:14px;
+    background:#2563EB;
+    color:#FFFFFF;
+    border:none;
+    border-radius:30px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:#1E40AF;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#020617;
+    color:#CBD5E1;
+    text-align:center;
+    padding:30px;
+}
+
+footer a{
+    color:#38BDF8;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:#F97316;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .contact-container{
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Custom Digital Art Commissions</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+        <a href="auth.html">Account</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="contact-hero">
+    <h1>Contact Us</h1>
+    <p>Have questions or custom requests? We'd love to hear from you.</p>
+</section>
+
+<!-- CONTACT CONTENT -->
+<section class="contact-container">
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p><strong>Email:</strong> support@digitalart.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Location:</strong> India</p>
+        <p>Feel free to send us a message anytime. We usually respond within 24 hours.</p>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2024 Custom Digital Art Commissions | 
+    <a href="#">Privacy Policy</a> |
+    <a href="#">Terms & Conditions</a>
+</footer>
+
+</body>
+</html>
